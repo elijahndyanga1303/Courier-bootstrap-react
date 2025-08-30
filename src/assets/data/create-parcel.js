@@ -1,0 +1,88 @@
+export const createParcelData = {
+  fieldsCustomer: [
+    {
+      type: 'text',
+      id: 'customer-name',
+      name: 'customer_name',
+      label: 'Customer Name',
+      required: true,
+    },
+    {
+      type: 'number',
+      id: 'customer-mobile',
+      name: 'customer_mobile',
+      label: 'Customer Mobile',
+      required: true,
+    },
+    {
+      select: true,
+      id: 'delivery-division',
+      name: 'delivery_division',
+      label: 'Delivery Division',
+      required: true,
+      options: ['Dhaka', 'Sylhet', 'Comilla'],
+    },
+    {
+      select: true,
+      id: 'delivery-district',
+      name: 'delivery_district',
+      label: 'Delivery District',
+      required: true,
+      options: ['Dhaka', 'Gazipur', 'Lalmatia'],
+    },
+    {
+      select: true,
+      id: 'delivery-area',
+      name: 'delivery_area',
+      label: 'Delivery Area',
+      required: true,
+      options: ['Dhaka', 'Kamrangirchar', 'Dhanmondi'],
+    },
+    {
+      id: 'delivery-area',
+      name: 'delivery_area',
+      label: 'Delivery Street',
+      type: 'text',
+      required: true,
+    },
+    {
+      id: 'delivery-area',
+      name: 'delivery_area',
+      label: 'Delivery House',
+      type: 'text',
+      required: true,
+    },
+    {
+      id: 'collection-amount',
+      name: 'collection_amount',
+      label: 'Collection amount',
+      type: 'number',
+      required: true,
+    },
+  ],
+
+  fieldsProduct: [
+    {
+      type: 'number',
+      id: 'product-price',
+      name: 'product_price',
+      label: 'Product Price (TK)',
+      required: true,
+    },
+    {
+      type: 'number',
+      id: 'product-mobile',
+      name: 'product_weight',
+      label: 'Product Weight (gm)',
+      required: true,
+    },
+    {
+      select: true,
+      id: 'product-type',
+      name: 'product_type',
+      required: true,
+      label: 'Product Type',
+      options: ['Solid', 'Liquid', 'Fragile'],
+    },
+  ],
+};
